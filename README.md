@@ -10,7 +10,7 @@
 
 - 🌱 Currently learning **DSA in C++** and **Python**
 - 🤖 Exploring **Machine Learning** (Coursera)
-- 💡 Interested in **AI/ML** and **Software Development**
+- 💡 Interested in **AI/ML** and **Solving DSA Questions**
 - 🎯 Looking for **IT Internship / Trainee** opportunities
 
 ---
@@ -67,8 +67,8 @@
 
 ## 📫 Connect With Me
 
-[
+
 
 ![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)
 
-](https://www.linkedin.com/in/tishya-patel)
+(https://www.linkedin.com/in/tishya-patel)
